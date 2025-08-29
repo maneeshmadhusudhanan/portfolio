@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.227d201e.css",
+    "main.js": "/static/js/main.53f96f2f.js",
+    "static/js/453.b1b2cc8a.chunk.js": "/static/js/453.b1b2cc8a.chunk.js",
+    "index.html": "/index.html",
+    "main.227d201e.css.map": "/static/css/main.227d201e.css.map",
+    "main.53f96f2f.js.map": "/static/js/main.53f96f2f.js.map",
+    "453.b1b2cc8a.chunk.js.map": "/static/js/453.b1b2cc8a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.227d201e.css",
+    "static/js/main.53f96f2f.js"
+  ]
+}
